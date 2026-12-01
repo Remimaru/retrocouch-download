@@ -6,17 +6,17 @@ Play PS1, PS2 and Switch games together with your friends: one library, one clic
 
 **[Get the latest version](https://github.com/Remimaru/retrocouch-download/releases/latest)**
 
-| System | File |
+| System | Direct download |
 |---|---|
-| Windows | `RetroCouch Setup.exe` (installs RetroCouch, no admin needed) |
-| Linux | `RetroCouch.AppImage` |
+| Windows | **[RetroCouch.Setup.exe](https://github.com/Remimaru/retrocouch-download/releases/latest/download/RetroCouch.Setup.exe)** (installs RetroCouch, no admin needed) |
+| Linux | **[RetroCouch.AppImage](https://github.com/Remimaru/retrocouch-download/releases/latest/download/RetroCouch.AppImage)** |
 
 After you install it once, RetroCouch updates itself: an **Update ready** card shows up in the app when there's a new version.
 
 ## Installing
 
 **Windows**
-1. Run `RetroCouch Setup.exe`.
+1. Run `RetroCouch.Setup.exe`.
 2. If Windows says *"Windows protected your PC"*, click **More info**, then **Run anyway**. This appears because RetroCouch isn't from the Microsoft Store.
 3. RetroCouch opens and walks you through setup.
 
